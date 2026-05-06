@@ -1,0 +1,8 @@
+[package]
+name = "rog"
+version = "0.2.0"
+edition = "2024"
+description = "A Rust logger"
+license = "MIT"
+
+[dependencies]
