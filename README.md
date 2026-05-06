@@ -4,7 +4,7 @@ A Rust logger. Provides macro `debugln!()` and `println!()`.
 
 ```toml
 [dependencies]
-rog = "0.1"
+rog = "0.2"
 ```
 
 I am fed up with the days of downloading xx packages in order to print a line of logs. No third-party dependencies, no extra features, make rog simple and pure.
